@@ -93,10 +93,11 @@ elif [ "$IS_NVIDIA" = true ]; then
         $PIP_CMD install torchcodec==0.9.1
     else
         echo "Installing standard NVIDIA PyTorch build..."
-        $PIP_CMD install --upgrade --index-url https://download.pytorch.org/whl/cu124 \
-            torch==2.5.1+cu124 \
-            torchvision==0.20.1+cu124 \
-            torchaudio==2.5.1+cu124
+        $PIP_CMD install --upgrade --index-url https://download.pytorch.org/whl/cu126 \
+            torch==2.9.1+cu126 \
+            torchvision==0.24.1+cu126 \
+            torchaudio==2.9.1+cu126
+        $PIP_CMD install torchcodec==0.9.1
     fi
 else
     echo "Installing CPU-only PyTorch build..."
